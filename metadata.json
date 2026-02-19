@@ -1,0 +1,5 @@
+{
+  "name": "Customer Requirement Analyzer",
+  "description": "An application to analyze customer requirements from text and images using Gemini AI.",
+  "requestFramePermissions": ["camera"]
+}
